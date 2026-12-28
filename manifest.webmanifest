@@ -1,0 +1,16 @@
+{
+  "name": "Claro – Spanisch lernen",
+  "short_name": "Claro",
+  "description": "Einfache Spanisch-Lern-App mit Bild-Vokabeln, Sätzen, Basis-Grammatik, Dialogen, Fehlerbuch und SRS.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1412",
+  "theme_color": "#0f1412",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
